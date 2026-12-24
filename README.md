@@ -89,11 +89,12 @@
 
 ---
 
+
 ## 📈 Contribution Graph
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vaibhavlonkar19&theme=tokyo-night&hide_border=true" width="100%"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=vaibhavlonkar19&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub Activity Graph" />
 
 </div>
 
